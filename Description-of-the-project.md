@@ -3,6 +3,12 @@
 
 **Interactions**:
 
+- Voting could be done by bumping one phone to the other.
+- The Fountain : We could have an interactive table in the middle of the place (or any suitable place where everybody can reach it) and people can approach this table and throw their tracks into it, using one of this patterns :
+*Cross-Device Drag and drop
+*Pick and Drop
+*Throwing
+
 - individual/group — iPhone/iPad (people can choose and vote for songs and so on in a group playlist);
 - individual — AppleTV (playlist manager is able to manage songs in the playlist, control the playback and do other stuff);
 - individual — Apple Watch (people can see whether their song is coming next, stalk other voters etc.) 
