@@ -9,6 +9,7 @@
 *Pick and Drop
 *Throwing
 
+
 - individual/group — iPhone/iPad (people can choose and vote for songs and so on in a group playlist);
 - individual — AppleTV (playlist manager is able to manage songs in the playlist, control the playback and do other stuff);
 - individual — Apple Watch (people can see whether their song is coming next, stalk other voters etc.) 
