@@ -1,0 +1,7 @@
+We're going to build a relatively simple application for iOS that will nevertheless leverage some rather complicated interfaces and patterns of interaction. Thankfully, many of them are reachable within Xcode native libraries without any external frameworks. We chose to build a native app now, not a crossplatform one, so it would be easy to implement the features that require easy access to a phone physical sensors. We're currently targeting development process only for mobile phones, however, the app will be designed to be universal out of the box, and, if the limited time of will allow us to do it, we may do some optimisations for tablets. The target lower version of the app is iPhone 6. 
+
+Thus, for camera-related features we will use the `UIImagePickerController` class. For determining location we'll leverage `CLLocationManager` class. For playing (previewing) music `AVAudioPlayer` class will be of use. 
+
+It may be enough to use Core Motion technology beginning from a standard `UIDevice` class for getting the data from accelerometer to support some motion gestures, such as shake, including custom ones. For advanced motion gestures, those that are not built in, we may need an external framework which is yet to be found.
+
+We also need to get live data from music services such as Spotify or SoundCloud. The access to them is provided via APIs, and Spotify even has a dedicated iOS SDK.
