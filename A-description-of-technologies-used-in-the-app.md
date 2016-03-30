@@ -4,4 +4,4 @@ Thus, for camera-related features we will use the `UIImagePickerController` clas
 
 It may be enough to use Core Motion technology beginning from a standard `UIDevice` class for getting the data from accelerometer to support some motion gestures, such as shake, including custom ones. For advanced motion gestures, those that are not built in, we may need an external framework which is yet to be found.
 
-We also need to get live data from music services such as Spotify or SoundCloud. The access to them is provided via APIs, and Spotify even has a dedicated iOS SDK.
+We use [Firebase](https://www.firebase.com) for storing database information. We also may need to get live data from music services such as Spotify or SoundCloud. The access to them is provided via APIs, and Spotify even has a dedicated iOS SDK. 
